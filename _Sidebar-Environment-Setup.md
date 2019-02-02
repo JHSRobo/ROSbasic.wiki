@@ -6,4 +6,8 @@
 
 [Network Setup](https://github.com/JHSRobo/ROSbasic/wiki/Network-Setup)
 
+## Testbench
+
 [Testbench Specific Setup](https://github.com/JHSRobo/ROSbasic/wiki/Testbench-ROV-Specific-Setup)
+
+## Running and Launching
