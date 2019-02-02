@@ -1,4 +1,5 @@
-# Test Bench Setup
+## How to setup the Testbench
+
 ### Reference the Test Bench spreadsheet to see components.
 
 ### Topside
