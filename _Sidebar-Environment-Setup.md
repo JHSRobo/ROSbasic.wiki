@@ -11,3 +11,5 @@
 [Testbench Specific Setup](https://github.com/JHSRobo/ROSbasic/wiki/Testbench-ROV-Specific-Setup)
 
 ## Running and Launching
+
+[Startup Steps Local Phase 0](https://github.com/JHSRobo/ROSbasic/wiki/Startup-Steps-Local-Phase-0)
