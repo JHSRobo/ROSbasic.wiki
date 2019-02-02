@@ -5,3 +5,5 @@
 [Clone Github Repo and Setup](https://github.com/JHSRobo/ROSbasic/wiki/Clone-Github-Repo-and-Setup)
 
 [Network Setup](https://github.com/JHSRobo/ROSbasic/wiki/Network-Setup)
+
+[Testbench Specific Setup](https://github.com/JHSRobo/ROSbasic/wiki/Testbench-ROV-Specific-Setup)
