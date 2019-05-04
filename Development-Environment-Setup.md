@@ -16,3 +16,7 @@ sudo apt-get install librealsense2-utils
 sudo apt-get install librealsense2-dev
 sudo apt-get install librealsense2-dbg
 ```
+* CV2
+`sudo apt-get install python-pip` if pip isn't installed
+`pip install imutils`
+`pip install numpy`
